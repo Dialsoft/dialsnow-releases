@@ -1,0 +1,36 @@
+DIALSNOW  /SNOW for The Major BBS v10                       Install Guide  v0.1
+==============================================================================
+By Marc (Dialsoft) and Claude (Anthropic AI).
+
+INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Run DIALSNOW-v0.1-Setup.exe and check the folder (C:\BBSV10).
+   If Windows says "Windows protected your PC", that is because the file is
+   new and unsigned: click "More info", then "Run anyway".
+3. Start the BBS and look for DIALSNOW LOADED in the audit trail.
+4. Log on and type /SNOW at a menu.
+
+ZIP
+Shut the BBS down, unzip into C:\BBSV10 keeping folders, start the BBS.
+
+IF DIALSNOW LOADED IS NOT IN THE AUDIT TRAIL
+DIALSNOW asks the BBS to load it without a menu page.  If yours does not,
+add a module page for "DIALSNOW Let It Snow" anywhere in the Menu Tree and
+restart.  (The page works too: choosing it makes it snow.)
+
+SETTINGS (sysops, live)
+    /SNOW SET                        every setting, with explanations
+    /SNOW SET WIND 8                 change one
+    /SNOW SET GREETING Happy New Year!
+    /SNOW SET DEFAULTS               back to the options in DIALSNOW.MSG
+Changes are saved in DIALSNOW\DIALSNOW.CFG.
+
+GOOD TO KNOW
+- Callers need ANSI on and an 80x24 screen or bigger.
+- It does not work inside the full screen editor, or in games that draw by
+  themselves.
+- In a busy chat, messages may end the snow quickly.  /SNOW SET PAGES NO
+  holds messages off instead; whoever sends one is told so.
+
+REMOVE IT
+Shut the BBS down and run C:\BBSV10\DIALSNOW\DIALUNIN.EXE.
