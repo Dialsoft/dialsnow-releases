@@ -1,10 +1,10 @@
-DIALSNOW  /SNOW for The Major BBS v10                       Install Guide v0.2.2
+DIALSNOW  /SNOW for The Major BBS v10                       Install Guide v0.2.3
 ==============================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
 INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Run DIALSNOW-v0.2.2-Setup.exe and check the folder (C:\BBSV10).
+2. Run DIALSNOW-v0.2.3-Setup.exe and check the folder (C:\BBSV10).
    If Windows says "Windows protected your PC", that is because the file is
    new and unsigned: click "More info", then "Run anyway".
 3. Start the BBS and look for DIALSNOW LOADED in the audit trail.
