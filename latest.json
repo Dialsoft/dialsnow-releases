@@ -1,14 +1,14 @@
 {
   "name": "DIALSNOW",
   "description": "Callers type /SNOW anywhere on The Major BBS v10 and it snows on their screen",
-  "version": "0.3.1",
-  "tag": "DIALSNOW-v0.3.1",
-  "published": "2026-12-27",
-  "setup": "https://github.com/Dialsoft/dialsnow-releases/releases/download/DIALSNOW-v0.3.1/DIALSNOW-v0.3.1-Setup.exe",
-  "setup_size": 347050,
-  "zip": "https://github.com/Dialsoft/dialsnow-releases/releases/download/DIALSNOW-v0.3.1/DIALSNOW-v0.3.1.zip",
-  "zip_size": 77605,
-  "release": "https://github.com/Dialsoft/dialsnow-releases/releases/tag/DIALSNOW-v0.3.1",
+  "version": "0.3.2",
+  "tag": "DIALSNOW-v0.3.2",
+  "published": "2026-12-28",
+  "setup": "https://github.com/Dialsoft/dialsnow-releases/releases/download/DIALSNOW-v0.3.2/DIALSNOW-v0.3.2-Setup.exe",
+  "setup_size": 347610,
+  "zip": "https://github.com/Dialsoft/dialsnow-releases/releases/download/DIALSNOW-v0.3.2/DIALSNOW-v0.3.2.zip",
+  "zip_size": 78012,
+  "release": "https://github.com/Dialsoft/dialsnow-releases/releases/tag/DIALSNOW-v0.3.2",
   "notes": "https://raw.githubusercontent.com/Dialsoft/dialsnow-releases/main/RELEASE_NOTES.md",
   "install": "https://raw.githubusercontent.com/Dialsoft/dialsnow-releases/main/INSTALL.TXT"
 }
