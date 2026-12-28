@@ -1,14 +1,14 @@
-DIALSNOW  /SNOW for The Major BBS v10                       Install Guide v0.2.3
+DIALSNOW  /SNOW for The Major BBS v10                       Install Guide v0.3.1
 ==============================================================================
 By Marc (Dialsoft) and Claude (Anthropic AI).
 
 INSTALLER (easiest)
 1. Shut the BBS down completely.
-2. Run DIALSNOW-v0.2.3-Setup.exe and check the folder (C:\BBSV10).
+2. Run DIALSNOW-v0.3.1-Setup.exe and check the folder (C:\BBSV10).
    If Windows says "Windows protected your PC", that is because the file is
    new and unsigned: click "More info", then "Run anyway".
 3. Start the BBS and look for DIALSNOW LOADED in the audit trail.
-4. Log on and type /SNOW at a menu.
+4. Log on and type /SNOW at a menu, or /AFK for the starfield.
 
 ZIP
 Shut the BBS down, unzip into C:\BBSV10 keeping folders, start the BBS.
@@ -22,10 +22,29 @@ SETTINGS (sysops, live)
     /SNOW SET                        every setting, with explanations
     /SNOW SET WIND 8                 change one
     /SNOW SET GREETING Happy New Year!
+    /SNOW SET AFK                    the settings of the starfield and AFK
+    /SNOW SET IDLE 5                 screen saver after 5 idle minutes
     /SNOW SET DEFAULTS               back to the options in DIALSNOW.MSG
 Changes are saved in DIALSNOW\DIALSNOW.CFG.
 
+THE STARFIELD AND AFK
+    /SNOW STARS                      the starfield, for as long as the snow
+    /AFK                             away from the keyboard: the starfield
+                                     stays until a key is pressed, with a sign
+                                     that says who is away and for how long
+    /AFK back after dinner           the same with a note on the sign
+Callers who do nothing at a menu for 3 minutes get it by themselves.  Turn
+that off with /SNOW SET IDLE 0.  Keep IDLE below the time after which your BBS
+logs idle callers off (IDLZAP, 20 minutes as delivered).
+The BBS doesn't count idle time while the starfield is up.  So it ends after
+15 minutes (IDLEMAX), or after an hour for /AFK (AFKMAX), and then the BBS
+counts and logs the caller off as always.
+
 GOOD TO KNOW
+- A page ends the starfield too, and stays on the screen: the screen saver
+  doesn't come back by itself until the caller has typed something.
+- The screen saver comes only at menus, never in an editor, a chat or a game,
+  and never over a half typed line.
 - Callers need ANSI on and an 80x24 screen or bigger.
 - It does not work inside the full screen editor, or in games that draw by
   themselves.
